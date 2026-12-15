@@ -1315,7 +1315,7 @@ public class TestRewriteValve extends TomcatBaseTest {
         ByteChunk res = new ByteChunk();
         Map<String, List<String>> resHead = new HashMap<>();
         int rc = methodUrl("http://localhost:" + getPort() + "/protected/secret", res, DEFAULT_CLIENT_TIMEOUT_MS,
-                null, resHead, Method.GET, false);
+                null, resHead, "GET", false);
 
         Assert.assertEquals(expectedStatusCode, rc);
         if (expectedLocation != null) {
