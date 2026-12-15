@@ -189,6 +189,15 @@ public class openssl_h {
     public static int X509_V_OK() {
         return X509_V_OK;
     }
+    private static final int X509_V_ERR_UNABLE_TO_GET_CRL = (int)3L;
+    /**
+     * {@snippet lang=c :
+     * #define X509_V_ERR_UNABLE_TO_GET_CRL 3
+     * }
+     */
+    public static int X509_V_ERR_UNABLE_TO_GET_CRL() {
+        return X509_V_ERR_UNABLE_TO_GET_CRL;
+    }
     private static final int X509_V_ERR_CRL_HAS_EXPIRED = (int)12L;
     /**
      * {@snippet lang=c :
@@ -252,37 +261,37 @@ public class openssl_h {
     public static int X509_V_ERR_APPLICATION_VERIFICATION() {
         return X509_V_ERR_APPLICATION_VERIFICATION;
     }
-    private static final int X509_V_ERR_OCSP_RESP_INVALID = (int)70L;
+    private static final int X509_V_ERR_OCSP_RESP_INVALID = (int)96L;
     /**
      * {@snippet lang=c :
-     * #define X509_V_ERR_OCSP_RESP_INVALID 70
+     * #define X509_V_ERR_OCSP_RESP_INVALID 96
      * }
      */
     public static int X509_V_ERR_OCSP_RESP_INVALID() {
         return X509_V_ERR_OCSP_RESP_INVALID;
     }
-    private static final int X509_V_ERR_OCSP_SIGNATURE_FAILURE = (int)71L;
+    private static final int X509_V_ERR_OCSP_SIGNATURE_FAILURE = (int)97L;
     /**
      * {@snippet lang=c :
-     * #define X509_V_ERR_OCSP_SIGNATURE_FAILURE 71
+     * #define X509_V_ERR_OCSP_SIGNATURE_FAILURE 97
      * }
      */
     public static int X509_V_ERR_OCSP_SIGNATURE_FAILURE() {
         return X509_V_ERR_OCSP_SIGNATURE_FAILURE;
     }
-    private static final int X509_V_ERR_OCSP_NOT_YET_VALID = (int)72L;
+    private static final int X509_V_ERR_OCSP_NOT_YET_VALID = (int)98L;
     /**
      * {@snippet lang=c :
-     * #define X509_V_ERR_OCSP_NOT_YET_VALID 72
+     * #define X509_V_ERR_OCSP_NOT_YET_VALID 98
      * }
      */
     public static int X509_V_ERR_OCSP_NOT_YET_VALID() {
         return X509_V_ERR_OCSP_NOT_YET_VALID;
     }
-    private static final int X509_V_ERR_OCSP_HAS_EXPIRED = (int)73L;
+    private static final int X509_V_ERR_OCSP_HAS_EXPIRED = (int)99L;
     /**
      * {@snippet lang=c :
-     * #define X509_V_ERR_OCSP_HAS_EXPIRED 73
+     * #define X509_V_ERR_OCSP_HAS_EXPIRED 99
      * }
      */
     public static int X509_V_ERR_OCSP_HAS_EXPIRED() {
@@ -791,6 +800,51 @@ public class openssl_h {
      */
     public static int OCSP_RESPONSE_STATUS_SUCCESSFUL() {
         return OCSP_RESPONSE_STATUS_SUCCESSFUL;
+    }
+    private static final int OCSP_RESPONSE_STATUS_MALFORMEDREQUEST = (int)1L;
+    /**
+     * {@snippet lang=c :
+     * #define OCSP_RESPONSE_STATUS_MALFORMEDREQUEST 1
+     * }
+     */
+    public static int OCSP_RESPONSE_STATUS_MALFORMEDREQUEST() {
+        return OCSP_RESPONSE_STATUS_MALFORMEDREQUEST;
+    }
+    private static final int OCSP_RESPONSE_STATUS_INTERNALERROR = (int)2L;
+    /**
+     * {@snippet lang=c :
+     * #define OCSP_RESPONSE_STATUS_INTERNALERROR 2
+     * }
+     */
+    public static int OCSP_RESPONSE_STATUS_INTERNALERROR() {
+        return OCSP_RESPONSE_STATUS_INTERNALERROR;
+    }
+    private static final int OCSP_RESPONSE_STATUS_TRYLATER = (int)3L;
+    /**
+     * {@snippet lang=c :
+     * #define OCSP_RESPONSE_STATUS_TRYLATER 3
+     * }
+     */
+    public static int OCSP_RESPONSE_STATUS_TRYLATER() {
+        return OCSP_RESPONSE_STATUS_TRYLATER;
+    }
+    private static final int OCSP_RESPONSE_STATUS_SIGREQUIRED = (int)5L;
+    /**
+     * {@snippet lang=c :
+     * #define OCSP_RESPONSE_STATUS_SIGREQUIRED 5
+     * }
+     */
+    public static int OCSP_RESPONSE_STATUS_SIGREQUIRED() {
+        return OCSP_RESPONSE_STATUS_SIGREQUIRED;
+    }
+    private static final int OCSP_RESPONSE_STATUS_UNAUTHORIZED = (int)6L;
+    /**
+     * {@snippet lang=c :
+     * #define OCSP_RESPONSE_STATUS_UNAUTHORIZED 6
+     * }
+     */
+    public static int OCSP_RESPONSE_STATUS_UNAUTHORIZED() {
+        return OCSP_RESPONSE_STATUS_UNAUTHORIZED;
     }
     private static final int V_OCSP_CERTSTATUS_GOOD = (int)0L;
     /**
